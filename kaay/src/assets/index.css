@@ -1,0 +1,225 @@
+/* =========================
+   STYLE GLOBAL KAAY DEM
+========================= */
+
+body {
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#f8f5ed;
+    color:#07111f;
+}
+
+
+/* TITRES */
+
+h1,h2,h3 {
+    font-weight:800;
+}
+
+
+
+/* =========================
+ INPUTS
+========================= */
+
+
+input,
+select {
+    width:100%;
+    padding:14px 18px;
+
+    border-radius:15px;
+
+    border:1px solid #ddd;
+
+    background:white;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.08);
+}
+
+
+
+input:focus,
+select:focus {
+
+    border-color:#e5a93d;
+
+    box-shadow:
+    0 0 0 4px rgba(229,169,61,.20);
+
+}
+
+
+
+/* LABEL */
+
+label {
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#07111f;
+
+}
+
+
+
+/* =========================
+ BOUTONS GENERAUX
+========================= */
+
+
+button {
+
+    background:
+    linear-gradient(
+    135deg,
+    #e5a93d,
+    #ffc857
+    );
+
+    color:#07111f;
+
+    padding:13px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover {
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(229,169,61,.4);
+
+}
+
+
+
+/* =========================
+ CARTES TRAJETS
+========================= */
+
+
+.card {
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+
+.card:hover {
+
+    transform:translateY(-5px);
+
+}
+
+
+
+/* =========================
+ FORMULAIRES
+========================= */
+
+
+.form-container {
+
+
+    max-width:450px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.15);
+
+}
+
+
+.form-container h2 {
+
+    text-align:center;
+
+    color:#07111f;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* =========================
+ HERO ACCUEIL
+========================= */
+
+
+.hero {
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #07111f,
+    #17324d
+    );
+
+
+    color:#f8f1df;
+
+    padding:80px 30px;
+
+    border-radius:0 0 40px 40px;
+
+}
+
+
+
+.hero h1 {
+
+    font-size:45px;
+
+}
+
+
+.hero span {
+
+    color:#e5a93d;
+
+}

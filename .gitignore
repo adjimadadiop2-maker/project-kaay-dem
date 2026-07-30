@@ -1,0 +1,12 @@
+# Backend Laravel
+kaay-dem/vendor/
+kaay-dem/.env
+kaay-dem/storage/*.key
+
+# Frontend React
+kaay/node_modules/
+kaay/dist/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
